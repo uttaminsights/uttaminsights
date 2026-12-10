@@ -61,6 +61,12 @@ End-to-end analysis of **8,807 Netflix titles** in MySQL: data cleaning, explora
 
 <a href="https://github.com/uttaminsights/netflix-sql-analysis"><img src="https://raw.githubusercontent.com/uttaminsights/netflix-sql-analysis/main/images/banner.svg" alt="Netflix SQL analysis: key numbers" width="720"></a>
 
+### 🎮 [Pageon Studio: Auto Video Studio for YouTube](https://github.com/uttaminsights/pageon-studio)
+Local Windows app that turns one Call of Duty Mobile recording into **2 YouTube Shorts + 1 full video**. It **reads the game's kill pop-ups with offline OCR** to find the best moments, edits them with beat-synced cuts, slow-mo, a reacting avatar and green-screen memes, then makes **unique thumbnails**, titles and tags. It schedules for **US prime time (shown in India time)** and uploads through the YouTube Data API with resumable, **self-healing uploads**: retries, quota-aware waits and automatic re-upload of stuck videos. A background guardian keeps it running 24/7. No paid AI, no cloud.
+`Python` `Flask` `FFmpeg` `OpenCV` `OCR` `YouTube Data API` `OAuth 2.0`
+
+<a href="https://github.com/uttaminsights/pageon-studio"><img src="https://raw.githubusercontent.com/uttaminsights/pageon-studio/main/docs/images/home.png" alt="Pageon Studio home screen" width="720"></a>
+
 ---
 
 ## 📈 What I bring

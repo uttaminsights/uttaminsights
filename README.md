@@ -37,12 +37,6 @@
 
 ## 🚀 Featured projects
 
-### 🏦 [LedgerSync: Bank Reconciliation](https://github.com/uttaminsights/LedgerSync)
-Full-stack app that reconciles bank statements with accounting books. A smart CSV importer (bank preambles, Indian number format, Dr/Cr, mixed date formats) feeds an **explainable matching engine** that scores every pair on amount, date, narration and reference numbers, auto-matches **~87%** of lines and sends the rest to a review queue with the reasons spelled out. It also catches gateway fees and mismatched invoice numbers, and supports per-account rules. Live dashboard with balance trend, ageing and cash flow, plus keyboard shortcuts and a printable report. **24 PRs, 22 tests, CI on every change.**
-`React` `Node.js` `Express` `SQLite` `Recharts` `GitHub Actions`
-
-<a href="https://github.com/uttaminsights/LedgerSync"><img src="https://raw.githubusercontent.com/uttaminsights/LedgerSync/main/docs/screenshots/dashboard.png" alt="LedgerSync reconciliation dashboard" width="720"></a>
-
 ### 🕷️ [Hotstar Scraper & Dashboard](https://github.com/uttaminsights/hotstar-scraper)
 C# / .NET 8 + Playwright scraper that captures JioHotstar's internal API responses and loads **210 movies, 430+ shows and 70,000+ episodes** into MySQL, with IMDb ratings and home-page promotions. Includes a dark streaming-style dashboard (Overview, Movies, TV Shows) with a one-click **Start run** button, shipped as a Windows app through GitHub Actions.
 `C#` `.NET 8` `Playwright` `MySQL` `ASP.NET Core` `GitHub Actions`
@@ -54,6 +48,12 @@ Full-stack hotel booking platform: live room availability, online payments (Payt
 `PHP` `MySQL` `Bootstrap 5` `JavaScript`
 
 <a href="https://github.com/uttaminsights/nivaara-hotel-booking"><img src="https://raw.githubusercontent.com/uttaminsights/nivaara-hotel-booking/main/docs/screenshots/home-hero.jpg" alt="Nivaara hotel booking system" width="720"></a>
+
+### 🏦 [LedgerSync: Bank Reconciliation](https://github.com/uttaminsights/LedgerSync)
+Full-stack app that reconciles bank statements with accounting books. A smart CSV importer (bank preambles, Indian number format, Dr/Cr, mixed date formats) feeds an **explainable matching engine** that scores every pair on amount, date, narration and reference numbers, auto-matches **~87%** of lines and sends the rest to a review queue with the reasons spelled out. It also catches gateway fees and mismatched invoice numbers, and supports per-account rules. Live dashboard with balance trend, ageing and cash flow, plus keyboard shortcuts and a printable report. **24 PRs, 22 tests, CI on every change.**
+`React` `Node.js` `Express` `SQLite` `Recharts` `GitHub Actions`
+
+<a href="https://github.com/uttaminsights/LedgerSync"><img src="https://raw.githubusercontent.com/uttaminsights/LedgerSync/main/docs/screenshots/dashboard.png" alt="LedgerSync reconciliation dashboard" width="720"></a>
 
 ### 📊 [Netflix SQL Analysis](https://github.com/uttaminsights/netflix-sql-analysis)
 End-to-end analysis of **8,807 Netflix titles** in MySQL: data cleaning, exploratory analysis, advanced SQL and business insights on genres, countries, directors, ratings and release trends.

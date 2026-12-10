@@ -28,11 +28,20 @@
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
 ## 🚀 Featured projects
+
+### 🏦 [LedgerSync: Bank Reconciliation](https://github.com/uttaminsights/LedgerSync)
+Full-stack app that reconciles bank statements with accounting books. A smart CSV importer (bank preambles, Indian number format, Dr/Cr, mixed date formats) feeds an **explainable matching engine** that scores every pair on amount, date, narration and reference numbers, auto-matches **~87%** of lines and sends the rest to a review queue with the reasons spelled out. It also catches gateway fees and mismatched invoice numbers, and supports per-account rules. Live dashboard with balance trend, ageing and cash flow, plus keyboard shortcuts and a printable report. **24 PRs, 22 tests, CI on every change.**
+`React` `Node.js` `Express` `SQLite` `Recharts` `GitHub Actions`
+
+<a href="https://github.com/uttaminsights/LedgerSync"><img src="https://raw.githubusercontent.com/uttaminsights/LedgerSync/main/docs/screenshots/dashboard.png" alt="LedgerSync reconciliation dashboard" width="720"></a>
 
 ### 🕷️ [Hotstar Scraper & Dashboard](https://github.com/uttaminsights/hotstar-scraper)
 C# / .NET 8 + Playwright scraper that captures JioHotstar's internal API responses and loads **210 movies, 430+ shows and 70,000+ episodes** into MySQL, with IMDb ratings and home-page promotions. Includes a dark streaming-style dashboard (Overview, Movies, TV Shows) with a one-click **Start run** button, shipped as a Windows app through GitHub Actions.
